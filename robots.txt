@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://cj1954.github.io/sitemap.xml
