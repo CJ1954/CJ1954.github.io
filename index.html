@@ -1,16 +1,140 @@
-<!DOCTYPE html>
-<html>
+<!doctype html>
+<html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>Yutong Huang</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Yutong Huang is a master’s student at ShanghaiTech University interested in online learning, reinforcement learning, and algorithm discovery with large language models.">
+  <meta name="theme-color" content="#fcfbf8">
+  <title>Yutong Huang | Academic Homepage</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="email.js" defer></script>
+  <script src="poster.js" defer></script>
 </head>
-<body>
-  <h1>Yutong Huang</h1>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="site-name" href="#top">Yutong Huang</a>
+      <nav aria-label="Main navigation">
+        <ul class="nav-links">
+          <li><a href="#research">Research</a></li>
+          <li><a href="#teaching">Teaching</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
 
-  <p>I am a student at ShanghaiTech University.</p>
+  <main id="main" class="shell">
+    <section class="intro" aria-labelledby="name">
+      <div class="intro-heading">
+        <h1 id="name">Yutong Huang</h1>
+        <p class="affiliation">Master’s student in Computer Science and Technology at
+          <a href="https://www.shanghaitech.edu.cn/en/">ShanghaiTech University</a>
+        </p>
+      </div>
+      <div class="intro-details">
+        <div class="bio">
+          <p>I am advised by <a href="https://sist.shanghaitech.edu.cn/liuxin7_en/main.htm">Professor Xin Liu</a>.
+            I received my bachelor’s degree in Information Engineering from
+            <a href="https://en.shu.edu.cn/">Shanghai University</a>.</p>
+          <p>My research interests include online learning and decision-making, reinforcement learning,
+            algorithm discovery with large language models, and the intersection of neuroscience and LLMs.</p>
+        </div>
+        <details class="email-contact">
+          <summary class="email">
+            <svg aria-hidden="true" focusable="false" width="20" height="20" viewBox="0 0 24 24"
+              fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="5" width="18" height="14" rx="2"/>
+              <path d="m4 7 8 6 8-6"/>
+            </svg>
+            <span>Email</span>
+          </summary>
+          <div class="email-panel">
+            <p class="email-address">huangyt2025@shanghaitech.edu.cn</p>
+            <div class="email-actions">
+              <button type="button" hidden>Copy address</button>
+              <a href="mailto:huangyt2025@shanghaitech.edu.cn">Open mail app</a>
+            </div>
+            <p class="email-status" role="status"></p>
+          </div>
+        </details>
+      </div>
+      <div id="profile-photo" class="media-frame profile-photo">
+        <img src="assets/yutong-huang-valley-portrait.png" width="918" height="1053" alt="Yutong Huang in a green valley">
+      </div>
+    </section>
 
-  <p>Email: huangyt2025@shanghaitech.edu.cn</p>
+    <section id="research" class="section research" aria-labelledby="research-heading">
+      <h2 id="research-heading">Research</h2>
+      <div class="entries">
+        <article class="research-card">
+          <div class="research-card-details">
+            <h3 class="entry-title">
+              <a href="https://neurips.cc/virtual/2026/poster/151855">Lyapunov-Driven Optimistic Learning for Online Scheduling with Multi-Stage Tasks</a>
+            </h3>
+            <p class="entry-meta"><strong>Yutong Huang</strong> and Xin Liu</p>
+            <p class="entry-meta"><cite>NeurIPS 2026</cite></p>
+          </div>
+          <a id="scheduling-poster" class="media-frame research-thumbnail poster-thumbnail"
+            href="assets/cold-poster.png" target="_blank" rel="noopener" aria-label="View the COLD poster" title="View poster">
+            <img src="assets/cold-poster-thumbnail.png" width="720" height="480"
+              alt="NeurIPS poster for the COLD scheduling paper">
+          </a>
+        </article>
+        <article class="research-card" id="bandit-project">
+          <div class="research-card-details">
+            <!-- Link the title when the blog URL is ready to share. -->
+            <h3 class="entry-title">Can LLMs Design Effective Algorithms for Online Decision-Making?</h3>
+            <p class="entry-meta entry-authors"><!-- Add the blog authors here. --></p>
+            <p class="entry-meta">Blog</p>
+          </div>
+          <div id="bandit-blog-image" class="media-frame research-thumbnail">
+            <span aria-hidden="true">Image</span>
+          </div>
+        </article>
+      </div>
+    </section>
 
-  <p>Research interests: reinforcement learning, machine learning, and decision making.</p>
+    <section id="teaching" class="section" aria-labelledby="teaching-heading">
+      <h2 id="teaching-heading">Teaching</h2>
+      <div class="entries">
+        <article class="entry">
+          <h3 class="entry-title">Algorithms and Data Structures <span class="course-code">(CS101)</span></h3>
+          <p class="entry-meta">Teaching Assistant · Undergraduate course</p>
+          <p class="entry-meta">School of Information Science and Technology, ShanghaiTech University</p>
+        </article>
+        <article class="entry">
+          <h3 class="entry-title">The Uses and Misuses of Technology: Defining Actual Intelligence in an Age of Artificial Intelligence <span class="course-code">(GEHA1291)</span></h3>
+          <p class="entry-meta">Teaching Assistant · Undergraduate philosophy course</p>
+          <p class="entry-meta">Institute of Humanities, ShanghaiTech University</p>
+        </article>
+        <article class="entry">
+          <h3 class="entry-title">Mathematics Teaching</h3>
+          <p class="entry-meta">Shanghai University</p>
+          <p class="entry-meta">During my undergraduate studies, I delivered supplementary lectures in
+            Advanced Mathematics, Linear Algebra, and Numerical Analysis.</p>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer shell">
+    <a href="#top">Back to top</a>
+  </footer>
+
+  <dialog id="poster-dialog" class="poster-dialog" aria-labelledby="poster-dialog-title">
+    <header class="poster-dialog-header">
+      <h2 id="poster-dialog-title">COLD Poster</h2>
+      <div class="poster-dialog-actions">
+        <a href="assets/cold-poster.png" target="_blank" rel="noopener">Open full-size image</a>
+        <form method="dialog">
+          <button type="submit" autofocus>Close</button>
+        </form>
+      </div>
+    </header>
+    <img src="assets/cold-poster-thumbnail.png" width="7200" height="4800"
+      alt="Lyapunov-Driven Optimistic Learning for Online Scheduling with Multi-Stage Tasks conference poster">
+  </dialog>
 </body>
 </html>
